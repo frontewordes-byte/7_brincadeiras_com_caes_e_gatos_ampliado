@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Brincadeiras com Cães e Gatos - Guia Premium para Tutores</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #E67E22;
+            --primary-dark: #D35400;
+            --secondary: #F39C12;
+            --accent: #E74C3C;
+            --success: #27AE60;
+            --text-dark: #2C3E50;
+            --text-medium: #34495E;
+            --text-light: #7F8C8D;
+            --bg-light: #FDFBF7;
+            --bg-white: #FFFFFF;
+            --shadow-sm: 0 2px 10px rgba(0,0,0,0.08);
+            --shadow-md: 0 8px 30px rgba(0,0,0,0.12);
+            --shadow-lg: 0 15px 50px rgba(0,0,0,0.15);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --transition: all 0.3s ease;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Botões */
+        .btn {
+            display: inline-block;
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            border: none;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            box-shadow: 0 4px 20px rgba(230, 126, 34, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(230, 126, 34, 0.5);
+        }
+
+        .btn-accent {
+            background: linear-gradient(135deg, var(--accent) 0%, #C0392B 100%);
+            color: white;
+            box-shadow: 0 4px 20px rgba(231, 76, 60, 0.4);
+        }
+
+        .btn-accent:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(231, 76, 60, 0.5);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #FFF8F0 0%, #FFE8D6 50%, #FFF8F0 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 80%;
+            height: 150%;
+            background: radial-gradient(circle, rgba(230, 126, 34, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 60%;
+            height: 120%;
+            background: radial-gradient(circle, rgba(231, 76, 60, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 40px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--text-dark);
+            margin-bottom: 24px;
+        }
+
+        .hero-text h1 span {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-text p {
+            font-size: 1.25rem;
+            color: var(--text-medium);
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Section Styling */
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Problem Section */
+        .problem {
+            background-color: var(--bg-white);
+        }
+
+        .problem-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .problem-image img {
+            width: 100%;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        .problem-text h2 {
+            font-size: 2.2rem;
+            color: var(--text-dark);
+            margin-bottom: 24px;
+        }
+
+        .problem-list {
+            list-style: none;
+            margin-top: 30px;
+        }
+
+        .problem-list li {
+            padding: 16px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .problem-list li:last-child {
+            border-bottom: none;
+        }
+
+        .check-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--accent), #C0392B);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Solution Section */
+        .solution {
+            background: linear-gradient(135deg, #FFF8F0 0%, #FFFFFF 100%);
+        }
+
+        .solution-cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .solution-card {
+            background: var(--bg-white);
+            padding: 36px 24px;
+            border-radius: var(--radius-md);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .solution-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .solution-card-icon {
+            font-size: 3rem;
+            margin-bottom: 16px;
+        }
+
+        .solution-card h3 {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .solution-card p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Curiosity Section */
+        .curiosity {
+            background-color: var(--bg-white);
+        }
+
+        .curiosity-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .curiosity-item {
+            background: var(--bg-light);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .curiosity-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .curiosity-image {
+            height: 350px;
+            overflow: hidden;
+        }
+
+        .curiosity-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .curiosity-item:hover .curiosity-image img {
+            transform: scale(1.05);
+        }
+
+        .curiosity-content {
+            padding: 32px;
+        }
+
+        .curiosity-content h3 {
+            font-size: 1.4rem;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+        }
+
+        .curiosity-content p {
+            color: var(--text-medium);
+            line-height: 1.7;
+        }
+
+        /* What You Get Section */
+        .what-you-get {
+            background: linear-gradient(135deg, #FFFFFF 0%, #FFF8F0 100%);
+        }
+
+        .ebook-mockup {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .ebook-mockup img {
+            max-width: 550px;
+            box-shadow: var(--shadow-lg);
+            border-radius: var(--radius-md);
+        }
+
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            margin-top: 40px;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .benefit-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--success), #219A52);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .benefit-text h4 {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+        }
+
+        .benefit-text p {
+            font-size: 0.95rem;
+            color: var(--text-medium);
+        }
+
+        /* Gallery Section */
+        .gallery {
+            background-color: var(--bg-white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 24px;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* Offer Section */
+        .offer {
+            background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .offer-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .offer h2 {
+            font-size: 2.2rem;
+            margin-bottom: 16px;
+        }
+
+        .offer-subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+
+        .price-box {
+            background: var(--bg-white);
+            color: var(--text-dark);
+            padding: 48px;
+            border-radius: var(--radius-lg);
+            display: inline-block;
+            margin-bottom: 32px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .price-label {
+            font-size: 1rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .price-value {
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        /* Guarantee Section */
+        .guarantee {
+            background-color: var(--bg-white);
+            text-align: center;
+        }
+
+        .guarantee-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--success), #219A52);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 32px;
+            font-size: 3rem;
+            color: white;
+        }
+
+        .guarantee h2 {
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+        }
+
+        .guarantee p {
+            color: var(--text-medium);
+            max-width: 600px;
+            margin: 0 auto 24px;
+        }
+
+        /* Final Section */
+        .final {
+            background: linear-gradient(135deg, #FFF8F0 0%, #FFE8D6 100%);
+            text-align: center;
+        }
+
+        .final-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .final h2 {
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin-bottom: 24px;
+            line-height: 1.4;
+        }
+
+        .final p {
+            font-size: 1.2rem;
+            color: var(--text-medium);
+            margin-bottom: 32px;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer p {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero-content,
+            .problem-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .solution-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .curiosity-grid,
+            .benefits-list,
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .btn {
+                padding: 16px 32px;
+                font-size: 1rem;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .solution-cards,
+            .curiosity-grid,
+            .benefits-list,
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text fade-in">
+                    <h1>Transforme alguns minutos do seu dia em <span>momentos inesquecíveis</span> com seu pet</h1>
+                    <p>Descubra 7 brincadeiras simples para deixar seu cão ou gato mais feliz, ativo e conectado com você usando coisas que você já tem em casa.</p>
+                    <a href="#offer" class="btn btn-primary">Quero meu guia agora</a>
+                </div>
+                <div class="hero-image fade-in">
+                    <img src="img/Gemini_Generated_Image_x4n8jtx4n8jtx4n8.png" alt="Cachorro e gato brincando felizes em casa com a tutora">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section problem">
+        <div class="container">
+            <div class="problem-content">
+                <div class="problem-image fade-in">
+                    <img src="img/Gemini_Generated_Image_h4b99nh4b99nh4b9.png" alt="Pet focado em atividade de caça ao tesouro com copos de papel">
+                </div>
+                <div class="problem-text fade-in">
+                    <h2>Seu pet parece entediado mesmo recebendo carinho?</h2>
+                    <p>Muitos tutores enfrentam esse desafio: o pet fica quieto, sem energia para brincar, e a rotina se torna repetitiva. Mas você não precisa de brinquedos caros para mudar isso!</p>
+                    <ul class="problem-list">
+                        <li><span class="check-icon">✓</span> Pouca interação durante o dia</li>
+                        <li><span class="check-icon">✓</span> Excesso de energia acumulada</li>
+                        <li><span class="check-icon">✓</span> Falta de atividades diferentes</li>
+                        <li><span class="check-icon">✓</span> Rotina repetitiva e monótona</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section solution">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>A solução está mais perto do que você imagina</h2>
+                <p>Pequenas brincadeiras podem transformar completamente a rotina do seu pet e fortalecer o vínculo entre vocês.</p>
+            </div>
+            <div class="solution-cards">
+                <div class="solution-card fade-in">
+                    <div class="solution-card-icon">🐶</div>
+                    <h3>Brincadeiras para cães</h3>
+                    <p>Atividades que cansam e divertem seu cachorro</p>
+                </div>
+                <div class="solution-card fade-in">
+                    <div class="solution-card-icon">🐱</div>
+                    <h3>Brincadeiras para gatos</h3>
+                    <p>Diversão pura para o seu felino explorador</p>
+                </div>
+                <div class="solution-card fade-in">
+                    <div class="solution-card-icon">🏠</div>
+                    <h3>Materiais simples</h3>
+                    <p>Tudo que você já tem em casa serve!</p>
+                </div>
+                <div class="solution-card fade-in">
+                    <div class="solution-card-icon">❤️</div>
+                    <h3>Mais conexão</h3>
+                    <p>Fortaleça o vínculo com seu pet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section curiosity">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Um pouco do que você vai descobrir</h2>
+                <p>Pequenas prévias das brincadeiras que vão mudar a vida do seu pet.</p>
+            </div>
+            <div class="curiosity-grid">
+                <div class="curiosity-item fade-in">
+                    <div class="curiosity-image">
+                        <img src="img/Gemini_Generated_Image_ro1s0gro1s0gro1s.png" alt="Gato explorando caixa de papelão customizada">
+                    </div>
+                    <div class="curiosity-content">
+                        <h3>Caixa Mágica para Gatos</h3>
+                        <p>Uma brincadeira simples usando uma caixa de papelão pode transformar o dia do seu gato, proporcionando horas de exploração e diversão.</p>
+                    </div>
+                </div>
+                <div class="curiosity-item fade-in">
+                    <div class="curiosity-image">
+                        <img src="img/Gemini_Generated_Image_oke899oke899oke8.png" alt="Cachorro brincando saudavelmente de cabo de guerra com sua tutora">
+                    </div>
+                    <div class="curiosity-content">
+                        <h3>Cabo de Guerra Saudável</h3>
+                        <p>Uma atividade de poucos minutos que ajuda seu cão a gastar energia de forma divertida, inteligente e controlada.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section what-you-get">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>O que você vai receber</h2>
+                <p>Um guia completo e prático para transformar a rotina do seu pet.</p>
+            </div>
+            <div class="ebook-mockup fade-in">
+                <img src="img/Gemini_Generated_Image_x4n8jtx4n8jtx4n8.png" alt="Guia Prático de Brincadeiras e Conexão">
+            </div>
+            <div class="benefits-list">
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-text">
+                        <h4>7 brincadeiras explicadas passo a passo</h4>
+                        <p>Instruções claras e fáceis de seguir</p>
+                    </div>
+                </div>
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-text">
+                        <h4>Materiais necessários</h4>
+                        <p>Tudo o que você precisa para cada atividade</p>
+                    </div>
+                </div>
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-text">
+                        <h4>Dicas de segurança</h4>
+                        <p>Cuidados essenciais para evitar acidentes</p>
+                    </div>
+                </div>
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-text">
+                        <h4>Calendário de 7 dias</h4>
+                        <p>Plano de atividades para uma semana completa</p>
+                    </div>
+                </div>
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-text">
+                        <h4>Lista de materiais seguros</h4>
+                        <p>O que usar e o que evitar para brinquedos caseiros</p>
+                    </div>
+                </div>
+                <div class="benefit-item fade-in">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-text">
+                        <h4>10 sinais de tédio no pet</h4>
+                        <p>Como identificar quando seu pet precisa de mais diversão</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section gallery">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Galeria de experiências felizes</h2>
+                <p>Veja como cães e gatos reagem positivamente a estímulos corretos.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    <img src="img/Gemini_Generated_Image_oke899oke899oke8.png" alt="Cachorro gastando energia saudável">
+                    <div class="gallery-overlay">
+                        <p>Gasto de energia e foco</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="img/Gemini_Generated_Image_h4b99nh4b99nh4b9.png" alt="Gato e cão usando o olfato">
+                    <div class="gallery-overlay">
+                        <p>Exploração e diversão mental</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="img/Gemini_Generated_Image_ro1s0gro1s0gro1s.png" alt="Tutor interagindo com o gato">
+                    <div class="gallery-overlay">
+                        <p>Momentos de pura conexão</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section offer" id="offer">
+        <div class="container">
+            <div class="offer-content fade-in">
+                <h2>Comece hoje a melhorar a rotina do seu pet</h2>
+                <p class="offer-subtitle">Um guia completo para transformar momentos simples em memórias inesquecíveis.</p>
+                
+                <div class="price-box">
+                    <div class="price-label">Preço especial</div>
+                    <div class="price-value"><span class="price-currency">R$</span>14,90</div>
+                </div>
+
+                <br>
+                <a href="https://chk.eduzz.com/VWGNVBXX07" class="btn btn-accent">Comprar agora</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section guarantee">
+        <div class="container">
+            <div class="guarantee-icon">🛡️</div>
+            <h2>Compra 100% segura</h2>
+            <p>Sua transação é protegida. Você recebe o guia digital imediatamente após a confirmação do pagamento.</p>
+            <a href="#offer" class="btn btn-primary">Quero garantir meu acesso</a>
+        </div>
+    </section>
+
+    <section class="section final">
+        <div class="container">
+            <div class="final-content fade-in">
+                <h2>"Seu pet não precisa de brinquedos caros. Muitas vezes ele só precisa de alguns minutos de atenção, criatividade e carinho."</h2>
+                <p>Junte-se a milhares de tutores que já transformaram a vida dos seus melhores amigos.</p>
+                <a href="#offer" class="btn btn-primary">Quero meu guia agora</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 7 Brincadeiras com Cães e Gatos. Todos os direitos reservados.</p>
+            <p style="margin-top: 8px;">Feito com ❤️ para pets felizes</p>
+        </div>
+    </footer>
+
+    <script>
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+
+        // Smooth scroll for anchor links (ignoring the external checkout link)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add subtle parallax effect to hero image
+        window.addEventListener('scroll', () => {
+            const heroImage = document.querySelector('.hero-image img');
+            if (heroImage) {
+                const scrolled = window.scrollY;
+                heroImage.style.transform = `translateY(${scrolled * 0.1}px)`;
+            }
+        });
+
+        // Add hover effect to solution cards with staggered animation
+        const cards = document.querySelectorAll('.solution-card');
+        cards.forEach((card, index) => {
+            card.style.transitionDelay = `${index * 100}ms`;
+        });
+    </script>
+</body>
+</html>
